@@ -12,8 +12,8 @@
 
 <br/>
 
-[![Stars](https://img.shields.io/github/stars/SEU_USER/owasp-top10-pratico?style=social)](https://github.com/SEU_USER/owasp-top10-pratico)
-[![Forks](https://img.shields.io/github/forks/SEU_USER/owasp-top10-pratico?style=social)](https://github.com/SEU_USER/owasp-top10-pratico)
+[![Stars](https://img.shields.io/github/stars/Deepaudit/owasp-top10-pratico?style=social)](https://github.com/SEU_USER/owasp-top10-pratico)
+[![Forks](https://img.shields.io/github/forks/Deepaudit/owasp-top10-pratico?style=social)](https://github.com/SEU_USER/owasp-top10-pratico)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
@@ -313,8 +313,8 @@ Você NÃO pode:
 
 Se este repositório te ajudou, considere dar uma ⭐ — isso ajuda outros desenvolvedores a encontrarem o conteúdo!
 
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/SEU_USER)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/SEU_PERFIL)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/Deepaudit)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/Deepaudit)
 
 </div>
 
